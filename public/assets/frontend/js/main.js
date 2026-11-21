@@ -1595,7 +1595,7 @@ document.addEventListener('DOMContentLoaded', () => {
   };
 
   initFaqAccordion();
-
+  
   // --------------------------------------------------------------------------
   // 13. DYNAMIC STAT NUMBER COUNTERS (About Highlights & Convention Centre Specs)
   // --------------------------------------------------------------------------

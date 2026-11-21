@@ -24,8 +24,8 @@
                     <span class="resort-kicker-text">PORTFOLIO</span>
                 </div>
                 <h2 class="resort-section-title heading-fade-in-up">
-                    <span class="az-title-dark">EXCLUSIVE PRIVATE</span><br>
-                    <span class="az-title-accent">POOL VILLA SUITES</span>
+                    <span class="az-title-dark">2 BHK & 4 BHK Luxury Stays</span><br>
+                    <span class="az-title-accent">Surrounded by Lush Greenery</span>
                 </h2>
             </div>
 
@@ -61,13 +61,9 @@
                                 } elseif (!empty($firstRoom->name)) {
                                     $firstSpecs[] = strtoupper($firstRoom->name);
                                 }
-                                if ($firstRoom->price) {
-                                    $firstSpecs[] =
-                                        '₹' .
-                                        number_format($firstRoom->price, 0) .
-                                        ' ' .
-                                        strtoupper($firstRoom->price_unit ?? 'per night');
-                                }
+                           if ($firstRoom->price) {
+    $firstSpecs[] = 'Starting from ₹' . number_format($firstRoom->price, 0);
+}
                             @endphp
                             {!! implode('<br>', $firstSpecs) !!}
                         @else
@@ -130,7 +126,7 @@
                 </div>
                 <h2 class="resort-section-title heading-fade-in-up">
                     <span class="az-title-dark">ARCHITECTURAL DETAILS</span><br>
-                    <span class="az-title-accent">CRAFTED FOR REST</span>
+                    <span class="az-title-accent">DESIGNED FOR COMFORT</span>
                 </h2>
             </div>
 
@@ -145,8 +141,7 @@
                     <div class="amenity-card-body">
                         <h3 class="resort-card-title">ELEGANT LIVING SPACES</h3>
                         <p class="amenity-card-desc">
-                            Thoughtfully designed interiors, comfortable furnishings, and serene surroundings create the
-                            perfect setting for relaxation and quality time.
+                            A bright, comfortable living area with soft seating, warm lighting and quiet surroundings, made for relaxing and spending time together.
                         </p>
                     </div>
                 </div>
@@ -160,8 +155,7 @@
                     <div class="amenity-card-body">
                         <h3 class="resort-card-title">CONTEMPORARY MASTER BEDROOM</h3>
                         <p class="amenity-card-desc">
-                            Plush king bedding, acoustic insulation, customized climate control, and ambient cove
-                            lighting designed for deep slumber.
+                            A clean, restful bedroom with a plush bed and soft linen, so you can sleep well and wake up fresh.
                         </p>
                     </div>
                 </div>
@@ -175,8 +169,7 @@
                     <div class="amenity-card-body">
                         <h3 class="resort-card-title">BESPOKE IN-VILLA DINING</h3>
                         <p class="amenity-card-desc">
-                            Farm-to-table gourmet culinary service served directly on your private patio by dedicated
-                            hospitality chefs.
+                            A dining space for the whole family, with meals made from our own farm’s vegetables, milk, eggs and fish.
                         </p>
                     </div>
                 </div>
@@ -228,8 +221,8 @@
                     <span class="resort-kicker-text">INTERIORS</span>
                 </div>
                 <h2 class="resort-section-title heading-fade-in-up">
-                    <span class="az-title-dark">COMFORT &amp; AESTHETICS</span><br>
-                    <span class="az-title-accent">IN EVERY CREATED SPACE</span>
+                    <span class="az-title-dark"> Quiet Elegance</span><br>
+                    <span class="az-title-accent"> in Every Corner</span>
                 </h2>
             </div>
 
@@ -244,9 +237,7 @@
                 <!-- Center: Narrative Description -->
                 <div class="resort-detail-center-content">
                     <p class="resort-detail-text">
-                        Every fixture and surface is carefully curated to offer serene privacy. Tailored for
-                        unforgettable honeymoons, intimate destination wedding stays, and holistic weekend retreats amid
-                        pristine nature.
+                         Soft light, cool rooms and green views from every window. The resort is made for slow mornings and restful nights, whether you are here for a wedding, a family weekend or a few days away from the city.
                     </p>
                 </div>
 
@@ -282,20 +273,18 @@
         </div>
 
         <div class="editorial-invitation-inner">
-            <span class="editorial-eyebrow">RESERVE YOUR MOMENT</span>
+            <span class="editorial-eyebrow"> RESERVE YOUR STAY</span>
             <h2 class="editorial-invitation-title heading-fade-in-up">
-                <span class="invitation-title-line az-title-dark">BEGIN CURATING YOUR</span>
-                <span class="invitation-title-line az-title-accent">EXTRAORDINARY RETREAT</span>
+                <span class="invitation-title-line az-title-dark"> BEGIN YOUR PEACEFUL</span>
+                <span class="invitation-title-line az-title-accent">GETAWAY AT AZEEZIA</span>
             </h2>
             <p class="editorial-invitation-desc">
-                Connect directly with our dedicated resort concierge to tour our private villas, curate bespoke culinary
-                menus, and reserve preferred dates for your milestone gathering.
-            </p>
+Tell us your dates and how many are travelling, and our team will help you choose the right stay, from a cosy 2 BHK to a roomy 4 BHK, with farm-fresh meals and lakeside moments if you wish. </p>
             <div class="editorial-invitation-actions">
                 <a href="{{ route('contact') }}" class="az-signature-btn"
                     aria-label="Connect with Resort Concierge">
                     <span class="az-sig-btn-line" aria-hidden="true"></span>
-                    <span class="az-sig-btn-text">CONNECT WITH RESORT CONCIERGE</span>
+                    <span class="az-sig-btn-text"> TALK TO OUR RESORT TEAM</span>
                     <span class="az-sig-btn-circle">
                         <svg class="az-sig-btn-arrow" width="16" height="16" viewBox="0 0 24 24"
                             fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
@@ -332,8 +321,8 @@
             }
 
             if ($r->price) {
-                $specs[] = '₹' . number_format($r->price, 0) . ' ' . strtoupper($r->price_unit ?? 'per night');
-            }
+    $specs[] = 'Starting from ₹' . number_format($r->price, 0);
+}
 
             return [
                 'name' => strtoupper($r->name),

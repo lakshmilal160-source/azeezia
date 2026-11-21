@@ -19,10 +19,7 @@
         <div class="about-intro-container">
             <div class="about-intro-content">
                 <p class="about-intro-lead">
-                    At Azeezia, we believe life's most cherished milestones deserve an extraordinary setting. Conceived
-                    with a deep reverence for nature and grand architectural hospitality, Azeezia seamlessly unites
-                    Kerala's finest  convention facilities with secluded private pool villas and a
-                    flourishing 65+ acre organic sanctuary in Thrissur.
+                  A good celebration needs room, good food and people who care how the day goes. That is what we try to offer in Pazhuvil, Thrissur, with a convention centre, a resort and a 65-acre organic farm in one place. We also run a second convention centre in Kochi.
                 </p>
             </div>
         </div>
@@ -58,8 +55,8 @@
 
                 <!-- 4. Large Central Circle: Verified 2,000+ Auditorium Capacity -->
                 <div class="brand-circle circle-central">
-                    <span class="stat-number stat-counter" data-target="2000" data-suffix="+"
-                        data-format="comma">2,000+</span>
+                    <span class="stat-number stat-counter" data-target="3000" data-suffix=""
+                        data-format="comma">3,000</span>
                     <span class="stat-label">AUDITORIUM CAPACITY</span>
                 </div>
 
@@ -102,11 +99,7 @@
                         <span class="az-title-accent">FOREVER, BETTER</span>
                     </h2>
                     <p class="arch-story-desc">
-                        Born from a passion to celebrate life’s grandest milestones in harmony with nature, Azeezia
-                        began as an aspiration by Mr. Abdul Azeez P.M. to create South India’s most inspiring
-                        destination for weddings, celebrations, and restorative retreats. Spanning 65+ serene acres in
-                        Pazhuvil, Thrissur, every hall, villa, and orchard is curated for pure elegance and lasting
-                        joy.
+                       Azeezia began with Mr. P.M. Abdul Azeez, Managing Director of the Azeezia Group of Companies. He wanted Kerala families to have a place for their biggest days that felt close to nature. In Pazhuvil, that idea became a convention centre, a resort and a working farm.
                     </p>
                     <a href="contact.html" class="az-signature-btn" aria-label="Explore Our Story at Azeezia">
                         <span class="az-sig-btn-line" aria-hidden="true"></span>
@@ -172,8 +165,7 @@
                     <div class="arch-card-pedestal">
                         <h3 class="arch-card-title">OUR VISION</h3>
                         <p class="arch-card-desc">
-                            To stand as South India's most cherished sanctuary for life's landmark celebrations —
-                            celebrated for harmonizing grand architectural scale with sustainable natural tranquility.
+                           To be the first place Kerala families think of for a big day, where large halls and open green space sit side by side.
                         </p>
                     </div>
                 </article>
@@ -187,8 +179,7 @@
                     <div class="arch-card-pedestal">
                         <h3 class="arch-card-title">OUR MISSION</h3>
                         <p class="arch-card-desc">
-                            To curate flawless, stress-free gatherings through heartfelt Kerala hospitality, authentic
-                            farm-to-table cuisine, modern amenities, and meticulous attention to every guest's joy.
+                        To welcome every guest warmly, serve food grown on our own land and keep the details in order, so hosts can enjoy their own event.
                         </p>
                     </div>
                 </article>
@@ -202,8 +193,7 @@
                     <div class="arch-card-pedestal">
                         <h3 class="arch-card-title">OUR VALUES</h3>
                         <p class="arch-card-desc">
-                            Rooted in authentic warmth, architectural perfection, uncompromised natural purity, and an
-                            enduring respect for the land and families who trust us with their memories.
+                         Warm welcomes, honest food, careful work, and respect for the land and for the families who trust us.
                         </p>
                     </div>
                 </article>
@@ -228,8 +218,7 @@
                 </h2>
 
                 <p class="az-faq-subtitle">
-                    Find answers to common questions about hosting celebrations,
-                    visiting our venues, and planning your stay at Azeezia.
+                  Answers to the things people ask us most before they book.
                 </p>
             </div>
 

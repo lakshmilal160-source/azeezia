@@ -19,8 +19,8 @@
 
                 <!-- Two-line Kicker Eyebrow: A DESTINATION / FOR LIFE'S FINEST MOMENTS -->
                 <div class="hero-eyebrow-kicker">
-                    <span class="hero-kicker-line">A DESTINATION</span>
-                    <span class="hero-kicker-line">FOR LIFE'S FINEST MOMENTS</span>
+                   
+                    <span class="hero-kicker-line">Kerala’s Finest Convention Centre</span>
                 </div>
 
                 <!-- Grand Display Heading: EXTRAORDINARY / CELEBRATIONS -->
@@ -93,9 +93,9 @@
 
                     <!-- Grand Serif Headline (Exact Reference Typography) -->
                     <h2 class="cc-grand-headline az-about-headline heading-fade-in-up">
-                        <span class="cc-hl-line cc-hl-line-1 az-title-dark">grand conventions,</span>
-                        <span class="cc-hl-line cc-hl-line-3 az-title-dark">seamless gatherings and</span>
-                        <span class="cc-hl-line cc-hl-line-4 az-title-accent">timeless celebrations</span>
+                        <span class="cc-hl-line cc-hl-line-1 az-title-dark">Thrissur’s Grand</span>
+                        <span class="cc-hl-line cc-hl-line-3 az-title-dark">Convention Centre for</span>
+                        <span class="cc-hl-line cc-hl-line-4 az-title-accent">Timeless Celebrations</span>
                     </h2>
 
                     <!-- Bottom Row: Sub Note & Button on Left, "meet" on Center/Right -->
@@ -104,10 +104,8 @@
                         <!-- Left Group: Supporting Paragraph + Signature Action Button -->
                         <div class="cc-bottom-left-group">
                             <p class="cc-sub-body-text">
-                                Spacious interiors,
-                                beautiful ambience and
-                                a venue designed to host<br>
-                                memorable events with ease.
+                                An elegant hall for 3,000 guests, crafted for destination
+                                weddings and grand celebrations.
                             </p>
 
                             <!-- Signature Action: Horizontal Line + AT AZEEZIA CONVENTION CENTRE + Circle Arrow Button -->
@@ -115,7 +113,7 @@
                                 <a href="{{ route('services') }}" class="cc-signature-link"
                                     aria-label="Explore Azeezia Convention Centre">
                                     <span class="cc-sig-line" aria-hidden="true"></span>
-                                    <span class="cc-sig-text">AT AZEEZIA CONVENTION CENTRE</span>
+                                    <span class="cc-sig-text">Take a Look Inside Azeezia</span>
                                     <span class="cc-sig-circle-btn">
                                         <svg class="cc-sig-arrow" width="16" height="16" viewBox="0 0 24 24"
                                             fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
@@ -140,11 +138,9 @@
                     <!-- Top Right Supporting Paragraph -->
                     <div class="cc-top-body-text">
                         <p>
-                            A premium convention centre for weddings,<br>
-                            corporate events and special celebrations,<br>
-                            Azeezia offers elegant spaces,<br>
-                            modern facilities and flawless hospitality<br>
-                            for every occasion.
+                           From the first blessing to the last toast,<br>
+                             Azeezia hosts your grandest occasions with refined halls,
+                            seamless service and grandeur in every detail.
                         </p>
                     </div>
 
@@ -261,16 +257,15 @@
 
                     <!-- Grand Headline (Two-Tone Brand Black & Olive Accent Combination) -->
                     <h2 class="az-about-headline heading-fade-in-up">
-                        <span class="az-title-dark">THRISSUR CONVENTION</span><br>
-                        <span class="az-title-accent">CENTER FEATURES</span>
+                        <span class="az-title-dark">Kerala’s Grandest </span><br>
+                        <span class="az-title-accent">Celebration Venue</span>
                     </h2>
 
                     <!-- Short Professional Description -->
                     <p class="az-about-desc">
-                        Crafted to host grand weddings, corporate conclaves, and milestone celebrations with effortless
-                        elegance. Azeezia Thrissur offers expansive halls, advanced audio-visual and DJ systems,
-                        seamless high-speed Wi-Fi, magnificent lighting, spacious parking, and luxurious seating designed
-                        for unforgettable gatherings.
+                        Two grand halls, one effortless experience. Our Main Hall seats 3,000 guests 
+                        and our Mini Hall seats 250+, with powerful sound, high-speed Wi-Fi, 
+                      generous dining space and parking for 1000+ cars. Everything a grand occasion asks for, beautifully in place.
                     </p>
 
                     <!-- Signature Read More Button -->
@@ -278,7 +273,7 @@
                         <a href="{{ route('services') }}" class="az-signature-btn"
                             aria-label="Read more about Thrissur Convention Center features">
                             <span class="az-sig-btn-line" aria-hidden="true"></span>
-                            <span class="az-sig-btn-text">READ MORE</span>
+                            <span class="az-sig-btn-text">View All Facilities</span>
                             <span class="az-sig-btn-circle">
                                 <svg class="az-sig-btn-arrow" width="16" height="16" viewBox="0 0 24 24"
                                     fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
@@ -388,14 +383,14 @@
                             <div class="az-slide-hero-col">
                                 <img src="{{ asset('storage/' . $service->image) }}"
                                     alt="Azeezia Executive Corporate Gathering" class="az-slide-hero-img" loading="lazy">
-                                {{-- <div class="az-hero-badge-tag">Azeezia Corporate</div> --}}
+                                {{-- <div class="az-hero-badge-tag">Corporate events</div> --}}
                             </div>
 
                             <!-- Right Content Column -->
                             <div class="az-slide-info-col">
                                 <!-- Eyebrow Row with Horizontal Olive Accent Line -->
                                 <div class="az-slide-eyebrow-row">
-                                    {{-- <span class="az-slide-eyebrow-text">WE HOST PROFESSIONAL GATHERINGS</span> --}}
+                                    {{-- <span class="az-slide-eyebrow-text">We Host Professional Gatherings with Confidence</span> --}}
                                     <span class="az-slide-eyebrow-line" aria-hidden="true"></span>
                                 </div>
 
@@ -512,11 +507,10 @@
             <div class="car-track-header" id="carTrackHeader">
 
                 <h2 class="car-track-title heading-fade-in-up">
-                    <span class="car-title-light az-title-dark">EXCLUSIVE EVENT</span>
-                    <span class="car-title-accent az-title-accent">SPECIAL OFFER</span>
+                    <span class="car-title-light az-title-dark">Book Your Date,</span>
+                    <span class="car-title-accent az-title-accent">Unlock the Extras</span>
                 </h2>
-                <p class="car-track-subtitle">Book your dream celebration at Azeezia to unlock exclusive privileges —
-                    including complimentary vintage bridal car entry, luxury decor upgrades &amp; bespoke venue packages.
+                <p class="car-track-subtitle">Reserve your celebration at Azeezia and step into a day of added privileges, from a complimentary vintage bridal car entry to decor upgrades and venue packages designed around you. 
                 </p>
                 <div class="car-track-cta">
                     <a href="#contact" class="az-signature-btn light btn-claim-offer"
@@ -613,8 +607,7 @@
             </div>
 
             <p class="az-moving-gallery-subtitle">
-                Every celebration tells a story. Explore moments from weddings, receptions, corporate gatherings, and grand
-                celebrations hosted at Azeezia.
+                Every celebration leaves a story behind. Walk through the weddings, receptions and grand occasions that have filled Azeezia with joy, and imagine your own day here.
             </p>
         </div>
 
@@ -771,8 +764,7 @@
                     <span class="az-title-accent">PROJECTS</span>
                 </h2>
                 <p class="az-upcoming-subtitle">
-                    Expanding our vision beyond premier event spaces into holistic wellness sanctuaries, bespoke waterfront
-                    dining, and immersive nature experiences.
+                    Azeezia is growing beyond grand celebrations into restful stays, Ayurvedic wellness and dining on the water, all set in the green of Pazhuvil.
                 </p>
             </div>
 
@@ -868,8 +860,7 @@
                                 <span class="az-title-accent">RESORT</span>
                             </h2>
                             <p class="az-editorial-description">
-                                Experience luxury and natural beauty with peaceful stays, private pool villas, and
-                                world-class amenities at Azeezia Resort in Thrissur.
+                               Begin your day with the sounds of birds and the greenery around you in our spacious 2 and 4 BHK rooms, a stone's throw away from the convention center. Ideal for families, wedding guests and weekend escapes.
                             </p>
                             <div class="az-editorial-btn-wrap">
                                 <a href="{{ route('resort') }}" class="az-signature-btn"
@@ -934,8 +925,7 @@
                                 <span class="az-title-accent">FARM</span>
                             </h2>
                             <p class="az-editorial-description">
-                                Discover fresh, organic produce and experience nature at its purest across our 65+ acre
-                                integrated organic farm in Thrissur.
+                               We grow over 65 different vegetables on 65 acres, and produce our own dairy, poultry and fish, so what arrives on your plate is fresh, honest and full of flavor.
                             </p>
                             <div class="az-editorial-btn-wrap">
                                 <a href="{{ route('organic-farm') }}" class="az-signature-btn"

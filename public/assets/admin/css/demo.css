@@ -105,3 +105,35 @@
   text-align: center;
   margin-top: 1rem;
 }
+
+/*
+* Dashboard Side Nav Scrolling & Pagination Fixes
+******************************************************************************/
+
+/* Ensure the sidebar menu-inner is fully scrollable and bounded inside viewport */
+.layout-menu-fixed .layout-menu .menu-inner {
+  height: calc(100% - 4.5rem);
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+/* Let PerfectScrollbar manage scrolling when initialized */
+.layout-menu-fixed .layout-menu .menu-inner.ps {
+  overflow: hidden !important;
+}
+
+/* Dashboard Pagination Fixes */
+.card-footer nav {
+  width: 100%;
+}
+
+.card-footer .pagination {
+  margin-bottom: 0;
+}
+
+/* Prevent any accidental unstyled SVG expansions */
+.pagination svg {
+  width: 1.25rem !important;
+  height: 1.25rem !important;
+  display: inline-block;
+}

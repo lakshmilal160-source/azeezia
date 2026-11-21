@@ -9,7 +9,7 @@
             <span class="footer-loc-name">{{ $conventionContact['name'] ?? 'Azeezia Convention Centre' }}</span>
             <div class="footer-loc-address">
               <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
-              <span>{{ $conventionContact['address'] ?? 'Padukkad, Thrissur, Kerala 680005' }}</span>
+              <span>{{ $conventionContact['address'] ?? 'Pazhuvil West, Near KSEB Substation, Thrissur, Kerala – 680564' }}</span>
             </div>
             <div class="footer-loc-phone">
               <i class="fas fa-phone-alt" aria-hidden="true"></i>
@@ -32,7 +32,7 @@
             <span class="footer-loc-name">{{ $resortContact['name'] ?? 'Azeezia Resort & 65+ Acre Farm' }}</span>
             <div class="footer-loc-address">
               <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
-              <span>{{ $resortContact['address'] ?? 'Near Heritage Valley, Thrissur, Kerala 680005' }}</span>
+              <span>{{ $resortContact['address'] ?? 'Pazhuvil West, Near KSEB Substation, Thrissur, Kerala – 680564' }}</span>
             </div>
             <div class="footer-loc-phone">
               <i class="fas fa-phone-alt" aria-hidden="true"></i>
@@ -71,7 +71,7 @@
               <img src="{{ !empty($siteSettings['logo']) ? asset('storage/' . $siteSettings['logo']) : asset('assets/frontend/images/logo.webp') }}" alt="{{ $siteSettings['site_name'] ?? 'Azeezia' }} - with the nature" class="footer-logo-img">
             </a>
             <p class="footer-about-text">
-              {{ $siteSettings['meta_description'] ?? 'Where life\'s finest celebrations meet peaceful nature. Premier convention centre, private luxury resort pool villas, and organic farm experiences in Thrissur, Kerala.' }}
+              {{ $siteSettings['meta_description'] ?? 'Where celebrations meet the calm of nature. A convention centre, resort stays and an organic farm, together in Pazhuvil, Thrissur.' }}
             </p>
             <div class="footer-social-row">
               <a href="{{ !empty($siteSettings['instagram_url']) ? $siteSettings['instagram_url'] : 'https://instagram.com' }}" target="_blank" rel="noopener" class="social-circle-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>

@@ -247,14 +247,6 @@
          Directly above footer, spans entire width of page, fully responsive
          ======================================================================== -->
     <section class="contact-fullwidth-map" aria-label="Azeezia Convention Centre Location Map">
-      <iframe 
-        class="contact-map-iframe"
-        title="Azeezia Convention Centre Location Map"
-        src="https://maps.google.com/maps?q={{ urlencode($conventionContact['address'] ?? 'Azeezia Convention Centre, Padukkad, Thrissur, Kerala 680005') }}&amp;t=&amp;z=15&amp;ie=UTF8&amp;iwloc=&amp;output=embed"
-        loading="lazy" 
-        allowfullscreen="" 
-        referrerpolicy="no-referrer-when-downgrade">
-      </iframe>
-    </section>
+<iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3923.9821045595695!2d76.15278177503674!3d10.422994489704768!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMTDCsDI1JzIyLjgiTiA3NsKwMDknMTkuMyJF!5e0!3m2!1sen!2sin!4v1795157420839!5m2!1sen!2sin" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>    </section>
   </main>
 @endsection

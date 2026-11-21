@@ -46,10 +46,10 @@ class Resort extends Model
         $phone = $resort?->contact_phone ?: '+91 75 94 95 0777';
         $email = $resort?->email ?: 'farm@azeezia.com';
         $name = $resort?->name ?: 'Azeezia Resort';
-        $url = 'https://maps.google.com/?q='.urlencode('Azeezia Resort, '.$address);
+        $url = 'https://maps.app.goo.gl/Dzv93bUWVabvtdTE9';
 
         return [
-            'name' => 'Azeezia Resort & 65+ Acre Farm',
+            'name' =>  $name,
             'resort_name' => $name,
             'combined_name' => 'Azeezia Resort & Organic Farm',
             'address' => $address,

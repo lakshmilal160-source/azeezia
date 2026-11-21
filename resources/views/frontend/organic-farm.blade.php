@@ -18,9 +18,9 @@
       <div class="farm-hero-header">
       
         <h2 class="farm-headline cc-grand-headline az-about-headline heading-fade-in-up">
-          <span class="cc-hl-line cc-hl-line-1">SUSTAINABLE EARTH,</span>
-          <span class="cc-hl-line cc-hl-line-3">MINDFUL FARMING AND</span>
-          <span class="cc-hl-line cc-hl-line-4">PURE ORGANIC HARVEST</span>
+          <span class="cc-hl-line cc-hl-line-1">Honest Farming,</span>
+          <span class="cc-hl-line cc-hl-line-3">Fresh Harvests and</span>
+          <span class="cc-hl-line cc-hl-line-4">a Taste That Is Different </span>
         </h2>
       </div>
 
@@ -35,10 +35,9 @@
 
           <!-- Central Floating Crisp White Card (Exact Reference Design) -->
           <div class="collage-white-card">
-            <h3 class="card-title">65+ ACRE INTEGRATED<br>ORGANIC ESTATE</h3>
+            <h3 class="card-title">65-Acre Organic Farm</h3>
             <p class="card-text">
-              From zero-chemical living soils and heirloom spice gardens to restorative agro-ecology, Azeezia nurtures a thriving sanctuary where pristine Kerala nature, biodiversity, and pure wellness flourish side by side.
-            </p>
+Vegetables, cows, country poultry and fish all share this land in Pazhuvil. It is a working farm, and visitors are welcome to walk through it.            </p>
           </div>
 
           <!-- Center-Right Overlapping Photo (Hands Gently Holding Fresh Botanical Harvest) -->
@@ -127,10 +126,12 @@
          ======================================================================== -->
     <section class="farm-pillars-section" id="pillars">
       <div class="pillars-header-block">
-        <span class="pillars-kicker">ROOTED IN RESPONSIBILITY</span>
-        <h2 class="pillars-title heading-fade-in-up"><span class="az-title-dark">THE FOUR PILLARS OF</span> <span class="az-title-accent">LIVING ECOLOGY</span></h2>
+        <span class="pillars-kicker">Rooted in Nature </span>
+        <h2 class="pillars-title heading-fade-in-up"><span class="az-title-dark">Four Things
+</span> <span class="az-title-accent">We Are Proud Of
+</span></h2>
         <p class="pillars-desc">
-          We don't merely avoid synthetic chemicals; we actively regenerate our soil microbial biology, preserve heritage cultivars, and respect the natural microclimates of Central Kerala.
+         What reaches your plate starts here, on our own land.
         </p>
       </div>
 
@@ -138,36 +139,36 @@
         <!-- Pillar 01 -->
         <div class="pillar-item">
           <span class="pillar-number">01 /</span>
-          <h3 class="pillar-name">Living Soils &amp; Zero Synthetic Inputs</h3>
+          <h3 class="pillar-name"> Garden-Fresh Vegetables</h3>
           <p class="pillar-body">
-            Enriched with traditional Jeevamrutha, cow compost, and organic green mulch. Our soil microbiome is teeming with natural bio-diversity, free of chemical fertilizers and toxic pesticides.
+More than 65 kinds of vegetables grow across our fields, raised the organic way. Picked fresh, they taste fuller and brighter than anything from the market.
           </p>
         </div>
 
         <!-- Pillar 02 -->
         <div class="pillar-item">
           <span class="pillar-number">02 /</span>
-          <h3 class="pillar-name">65+ Acre Integrated Agroforestry</h3>
+          <h3 class="pillar-name">Heritage Dairy</h3>
           <p class="pillar-body">
-            Multi-tiered canopy farming where towering coconut palms shelter cardamom, nutmeg, Malabar pepper vines, vanilla, and heirloom banana groves in natural synergy.
+           Our cows are raised in the traditional heritage way, with open space and a calm pastoral life. Their milk reaches you fresh, rich and honest.
           </p>
         </div>
 
         <!-- Pillar 03 -->
         <div class="pillar-item">
           <span class="pillar-number">03 /</span>
-          <h3 class="pillar-name">Apiculture &amp; Natural Pollination</h3>
+          <h3 class="pillar-name"> Country Poultry and Eggs</h3>
           <p class="pillar-body">
-            Home to native stingless bee colonies (Cerana &amp; Trigona) that naturally pollinate our fruit orchards and produce raw, unpasteurized wild honey known for ancient wellness properties.
+            Country birds roam freely on open land. The result is farm eggs and tender chicken with the true flavour of village cooking.
           </p>
         </div>
 
         <!-- Pillar 04 -->
         <div class="pillar-item">
           <span class="pillar-number">04 /</span>
-          <h3 class="pillar-name">Rainwater Harvest &amp; Closed Loops</h3>
+          <h3 class="pillar-name"> Fresh Lake Fish</h3>
           <p class="pillar-body">
-            100% of monsoon rainwater is captured across bio-retention ponds and aquifers. Agricultural biomass is vermicomposted, creating a perpetual zero-waste regenerative cycle.
+           Fish from our own waters reach the table at their freshest. Guests can also try fishing here, and watch the ducks glide across the lake.
           </p>
         </div>
       </div>
@@ -283,18 +284,18 @@
       </div>
 
       <div class="editorial-invitation-inner">
-        <span class="editorial-eyebrow">RESERVE YOUR MOMENT</span>
+        <span class="editorial-eyebrow">Plan Your Visit</span>
         <h2 class="editorial-invitation-title heading-fade-in-up">
-          <span class="invitation-title-line az-title-dark">BEGIN CURATING YOUR</span>
-          <span class="invitation-title-line az-title-accent">ORGANIC ESTATE JOURNEY</span>
+          <span class="invitation-title-line az-title-dark">Come Spend a Day
+</span>
+          <span class="invitation-title-line az-title-accent">On Our Organic Farm</span>
         </h2>
         <p class="editorial-invitation-desc">
-          Connect directly with our dedicated estate curators to tour our organic botanical groves, curate bespoke culinary menus, and reserve preferred dates for your milestone gathering.
-        </p>
+Planning a visit for family or a group? Tell us when, and we will arrange the farm walk, fishing or a lakeside barbecue.        </p>
         <div class="editorial-invitation-actions">
           <a href="{{ route('contact') }}" class="az-signature-btn" aria-label="Connect with Estate Curator">
             <span class="az-sig-btn-line" aria-hidden="true"></span>
-            <span class="az-sig-btn-text">CONNECT WITH ESTATE CURATOR</span>
+            <span class="az-sig-btn-text">Plan a Visit</span>
             <span class="az-sig-btn-circle">
               <svg class="az-sig-btn-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <line x1="5" y1="12" x2="19" y2="12"></line>

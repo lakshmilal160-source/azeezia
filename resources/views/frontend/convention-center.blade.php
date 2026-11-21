@@ -21,11 +21,11 @@
       <div class="convention-intro-container">
         <span class="convention-eyebrow">SERVING THRISSUR &amp; CENTRAL KERALA</span>
         <h2 class="az-editorial-heading convention-hero-title">
-          <span class="az-title-dark">THRISSUR'S GRAND WEDDING &amp;</span><br>
-          <span class="az-title-accent">EVENT DESIGN EXPERTS</span>
+          <span class="az-title-dark">A Wedding and Event Venue</span><br>
+          <span class="az-title-accent">in the Heart of Pazhuvil</span>
         </h2>
         <p class="convention-mission-text">
-          {{ $centre->short_description ?? "Where architectural grandeur meets nature's timeless tranquility. Azeezia Convention Centre is crafted for Kerala's most prestigious weddings, cultural galas, and landmark celebrations — offering a 2,000-guest  grand auditorium, dedicated banquet dining, world-class acoustic engineering, and legendary hospitality nestled in Thrissur." }}
+          {{ $centre->short_description ?? "The centre sits among trees and farmland. It has a main hall for 3,000 guests, a mini hall for 250+, a large dining area and parking for over 1000+ cars, which makes big family occasions a lot less stressful to plan." }}
         </p>
       </div>
     </section>
@@ -128,7 +128,7 @@
 
           <div class="spec-card">
             <div class="spec-number">
-              <span class="stat-counter-val" data-target="2000" data-format="comma">2,000</span><span class="spec-suffix">+</span>
+              <span class="stat-counter-val" data-target="3000" data-format="comma">3,000</span><span class="spec-suffix"></span>
             </div>
             <div class="spec-label">Auditorium Capacity</div>
           </div>
@@ -165,7 +165,7 @@
     <section class="convention-spaces-section" aria-label="Venue Spaces & Facilities">
       <div class="container">
         <div class="spaces-header-wrap">
-          <span class="convention-eyebrow">WORLD-CLASS INFRASTRUCTURE</span>
+          <span class="convention-eyebrow"> Built for Every Occasion</span>
           <h2 class="az-editorial-heading spaces-title">
             <span class="az-title-dark">SPACES DESIGNED FOR</span>
             <span class="az-title-accent">CELEBRATION</span>
@@ -218,7 +218,7 @@
                 <h3 class="space-card-title">Grand Hall</h3>
                 <p class="space-card-desc">An expansive high-ceiling hall offering uninterrupted visibility from all vantage points, central air-conditioning, and expansive elevated stage design.</p>
                 <ul class="space-card-features">
-                  <li><i class="fas fa-check"></i> 2,000+ Guest Capacity</li>
+                  <li><i class="fas fa-check"></i> 3,000 Guest Capacity</li>
                   <li><i class="fas fa-check"></i> Zero Pillar Obstructions</li>
                   <li><i class="fas fa-check"></i> Broadcast AV Integration</li>
                 </ul>
