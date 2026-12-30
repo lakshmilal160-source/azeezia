@@ -113,6 +113,83 @@
     </section>
 
     <!-- ========================================================================
+         UPCOMING AMENITIES (SWIMMING POOL & BAMBOO COTTAGES)
+         Cohesive Design Language Matching Portfolio & Architectural Amenities Sections
+         ======================================================================== -->
+    <section class="az-upcoming-amenities" id="upcoming-amenities">
+        <div class="resort-container az-amenities-container">
+
+            <!-- Section Header with Vertical Line Kicker -->
+            <div class="resort-section-header-block az-upcoming-header-block">
+                <div class="resort-vertical-line-kicker">
+                    <span class="resort-v-line"></span>
+                    <span class="resort-kicker-text">UPCOMING</span>
+                </div>
+                <div class="az-upcoming-title-wrap">
+                    <h2 class="resort-section-title heading-fade-in-up">
+                        <span class="az-title-dark">Upcoming Amenities</span><br>
+                        <span class="az-title-accent">Enhancing Your Stay, Soon</span>
+                    </h2>
+                    <p class="az-upcoming-lead-desc">
+                        We are excited to bring you more experiences at Azeezia. Our swimming pool and bamboo cottages are expected to be completed by the end of December. <span>Stay tuned for more updates!</span>
+                    </p>
+                </div>
+            </div>
+
+            <!-- Upcoming Amenities Grid -->
+            <div class="az-amenities-grid">
+
+                <!-- Swimming Pool -->
+                <div class="az-amenity-card resort-amenity-card">
+                    <div class="az-amenity-image amenity-card-img-wrap">
+                        <img src="{{ asset('assets/frontend/images/swimming_pool.webp') }}"
+                             alt="Azeezia Resort Swimming Pool" loading="lazy">
+                        <div class="az-amenity-icon" aria-hidden="true">
+                            <i class="fa-solid fa-water"></i>
+                        </div>
+                    </div>
+
+                    <div class="az-amenity-content amenity-card-body">
+                        <div class="az-coming-soon">
+                            <span></span>
+                            COMING SOON
+                            <span></span>
+                        </div>
+                        <h3 class="resort-card-title az-amenity-title">SWIMMING POOL</h3>
+                        <p class="amenity-card-desc az-amenity-desc">
+                            Take a refreshing dip in our soon-to-open swimming pool, designed for serene leisure and relaxed poolside moments.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Bamboo Cottages -->
+                <div class="az-amenity-card resort-amenity-card">
+                    <div class="az-amenity-image amenity-card-img-wrap">
+                        <img src="{{ asset('assets/frontend/images/bamboo.webp') }}"
+                             alt="Azeezia Resort Bamboo Cottages" loading="lazy">
+                        <div class="az-amenity-icon" aria-hidden="true">
+                            <i class="fa-solid fa-house"></i>
+                        </div>
+                    </div>
+
+                    <div class="az-amenity-content amenity-card-body">
+                        <div class="az-coming-soon">
+                            <span></span>
+                            COMING SOON
+                            <span></span>
+                        </div>
+                        <h3 class="resort-card-title az-amenity-title">BAMBOO COTTAGES</h3>
+                        <p class="amenity-card-desc az-amenity-desc">
+                            Experience nature up close in our upcoming bamboo cottages, crafted for authentic eco-luxury and peaceful stays.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================================================
          SECTION 4: ARCHITECTURAL SPACES & AMENITIES (EXACT REFERENCE SECTION 3)
          3-Column Horizontal Photo Cards with Underlined Titles & Captions
          ======================================================================== -->

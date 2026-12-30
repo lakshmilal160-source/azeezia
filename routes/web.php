@@ -19,6 +19,7 @@ use App\Http\Controllers\Admin\WhatWeOfferController;
 use App\Http\Controllers\SitemapController;
 use App\Http\Controllers\WebsiteController;
 use Illuminate\Support\Facades\Route;
+use Illuminate\Support\Facades\Artisan;
 
 // Public Root Route
 Route::controller(WebsiteController::class)->group(function () {
@@ -36,11 +37,11 @@ Route::controller(WebsiteController::class)->group(function () {
 // Dynamic SEO Sitemaps & Search Engine Directives
 Route::get('/sitemap.xml', [SitemapController::class, 'sitemap'])->name('sitemap');
 Route::get('/robots.txt', [SitemapController::class, 'robots'])->name('robots');
-
+Route::get('/azee-dashboard', [AuthController::class, 'login'])->name('admin.login');
 // Admin Panel Routes
 Route::prefix('admin')->name('admin.')->group(function () {
     // Guest Authentication
-    Route::get('/', [AuthController::class, 'login'])->name('login');
+    
     Route::post('/login', [AuthController::class, 'loginPost'])->name('login.post');
 
     // Authenticated Admin Routes
@@ -117,4 +118,15 @@ Route::prefix('admin')->name('admin.')->group(function () {
         | Route::put('/seo/{seo}', [\App\Http\Controllers\Admin\PageSeoController::class, 'update'])->name('seo.update');
         */
     });
+});
+
+Route::get('/storage-link', function () {
+    Artisan::call('storage:link');
+
+    return 'Storage link created';
+});
+Route::get('/clear-cache',function(){
+    Artisan::call('optimize:clear');
+        Artisan::call('optimize');
+    return "Cache Cleared";
 });

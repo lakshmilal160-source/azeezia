@@ -94,7 +94,6 @@
                     class="form-control @error('email') is-invalid @enderror"
                     id="email"
                     name="email"
-                    placeholder="admin@azeezia.com"
                     value="{{ old('email') }}"
                     required
                     autofocus
